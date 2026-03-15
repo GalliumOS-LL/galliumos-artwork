@@ -1,6 +1,6 @@
 [Plymouth Theme]
-Name=GalliumOS Logo
-Description=A theme that features a background with a logo.
+Name=GalliumOS
+Description=The old GalliumOS logo spinner.
 ModuleName=script
 
 [script]

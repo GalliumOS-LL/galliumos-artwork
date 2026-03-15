@@ -1,3 +1,10 @@
+galliumos-artwork (24.04) noble; urgency=medium
+
+  * Restore original GalliumOS spinner
+  * Update for use with Ubuntu 24.04
+
+ -- Jason Powell <jay@hatestheinternet.com>  Wed, 11 Sep 2024 05:45:34 +0000
+
 galliumos-artwork (3.0) bismuth; urgency=medium
 
   * Prepare for GalliumOS 3.0

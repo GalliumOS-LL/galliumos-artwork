@@ -1,5 +1,7 @@
 #!/bin/bash
 
+set -e
+
 update-alternatives --install \
   /usr/share/plymouth/themes/default.plymouth \
   default.plymouth \
@@ -9,6 +11,5 @@ update-alternatives --install \
 update-alternatives --set default.plymouth \
   /usr/share/plymouth/themes/galliumos-logo/galliumos-logo.plymouth
 
-update-initramfs -k all -u
+#DEBHELPER#
 
-exit 0

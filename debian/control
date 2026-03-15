@@ -1,14 +1,13 @@
 Source: galliumos-artwork
 Section: x11
 Priority: optional
-Maintainer: GalliumOS <galliumos@galliumos.org>
-Build-Depends: debhelper (>= 9)
+Maintainer: JalliumOS <jalliumos@jalliumos.org>
+Build-Depends: debhelper (>= 10)
 Standards-Version: 3.9.6
 
 Package: galliumos-artwork
 Architecture: all
-Depends: ${misc:Depends}, xubuntu-artwork, galliumos-wallpapers, 
- plymouth-theme-galliumos-logo, plymouth-theme-galliumos-text
+Depends: ${misc:Depends}, xubuntu-artwork, galliumos-wallpapers
 Replaces: xubuntu-artwork
 Description: GalliumOS themes and artwork
  This package contains GalliumOS themes and artwork.
@@ -22,9 +21,8 @@ Description: GalliumOS wallpapers
 
 Package: plymouth-theme-galliumos-logo
 Architecture: all
-Depends: ${misc:Depends}, plymouth, plymouth-label
+Depends: ${misc:Depends}, plymouth-x11, plymouth-label
 Provides: plymouth-theme
-Breaks: plymouth (<< 0.9.2-3ubuntu1~),
 Description: graphical boot animation and logger - galliumos-logo theme
  Plymouth is an application that runs very early in the boot process
  (even before the root filesystem is mounted!) that provides a graphical
@@ -36,7 +34,6 @@ Package: plymouth-theme-galliumos-text
 Architecture: all
 Depends: ${misc:Depends}, plymouth
 Provides: plymouth-theme
-Breaks: plymouth (<< 0.9.2-3ubuntu1~),
 Description: graphical boot animation and logger - galliumos-text theme
  Plymouth is an application that runs very early in the boot process
  (even before the root filesystem is mounted!) that provides a graphical
